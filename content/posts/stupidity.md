@@ -19,7 +19,7 @@ slug: "/stupidity/"
 <!-- /wp:group -->
 
 <!-- wp:paragraph -->
-<p>When comparing stupidity to ignorance, ignorance is by far to be preferred.  Ignorance has an easy cure - exposure.  Once you've read and understood <a href="https://en.wikipedia.org/wiki/Wronger_than_wrong">"More Wrong Than Wrong</a>" and "Just winning an argument does not make you right", your world has expanded for the better.</p>
+<p>When comparing stupidity to ignorance, ignorance is by far to be preferred.  Ignorance has an easy cure -- exposure.  Once you've read and understood "<a href="https://en.wikipedia.org/wiki/Wronger_than_wrong">More Wrong Than Wrong</a>" and "Just winning an argument does not make you right", your world has expanded for the better.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -32,6 +32,6 @@ slug: "/stupidity/"
 
 <!-- wp:paragraph -->
 <p>"All animals are under stringent selection pressure to be as stupid as they can get away with."<br>
-  &nbsp;&nbsp;  -- Peter Watts, "<a href="https://smile.amazon.com/Echopraxia-Firefall-Book-Peter-Watts-ebook/dp/B00IHCBDJ0/">"Echophraxia"</a><br>
+  &nbsp;&nbsp;  -- Peter Watts, "<a href="https://smile.amazon.com/Echopraxia-Firefall-Book-Peter-Watts-ebook/dp/B00IHCBDJ0/">Echophraxia</a>"<br>
   &nbsp;&nbsp;  -- <a href="https://quotes.pub/q/all-animals-are-under-stringent-selection-pressure-to-be-as--430490">Pete Richerson and Robert Boyd</a></p>
 <!-- /wp:paragraph -->

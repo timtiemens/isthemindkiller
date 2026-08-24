@@ -1,6 +1,7 @@
 baseURL = 'https://fear.isthemindkiller.com'
 locale = 'en-us'
 title = 'Fear Is The Mind Killer'
+enableGitInfo = true
 
 theme = 'astra-pro'
 
@@ -10,6 +11,9 @@ theme = 'astra-pro'
 [permalinks]
   [permalinks.page]
     posts = '/:year/:month/:slug/'
+
+[frontmatter]
+    lastmod = [ ':git', 'lastmod' ]
 
 [markup]
   [markup.goldmark]
