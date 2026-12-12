@@ -2,39 +2,41 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/categories/</loc>
+    <loc>https://fear.isthemindkiller.com/categories/</loc>
+    <lastmod>2026-08-23T21:39:42-05:00</lastmod>
+  </url><url>
+    <loc>https://fear.isthemindkiller.com/</loc>
+    <lastmod>2026-08-23T21:39:42-05:00</lastmod>
+  </url><url>
+    <loc>https://fear.isthemindkiller.com/2026/12/jung-anger/</loc>
+  </url><url>
+    <loc>https://fear.isthemindkiller.com/posts/</loc>
+    <lastmod>2026-08-23T21:39:42-05:00</lastmod>
+  </url><url>
+    <loc>https://fear.isthemindkiller.com/categories/uncategorized/</loc>
+    <lastmod>2026-08-23T21:39:42-05:00</lastmod>
+  </url><url>
+    <loc>https://fear.isthemindkiller.com/2022/04/feeling-afraid-is-acceptable/</loc>
     <lastmod>2026-08-23T21:27:29-05:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/</loc>
-    <lastmod>2026-08-23T21:27:29-05:00</lastmod>
+    <loc>https://fear.isthemindkiller.com/2021/06/stupidity/</loc>
+    <lastmod>2026-08-23T21:39:42-05:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/2022/04/feeling-afraid-is-acceptable/</loc>
-    <lastmod>2026-08-23T21:27:29-05:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/posts/</loc>
-    <lastmod>2026-08-23T21:27:29-05:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/categories/uncategorized/</loc>
-    <lastmod>2026-08-23T21:27:29-05:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/2021/06/stupidity/</loc>
-    <lastmod>2026-08-23T21:27:29-05:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/2021/05/two-wolves/</loc>
+    <loc>https://fear.isthemindkiller.com/2021/05/two-wolves/</loc>
     <lastmod>2026-03-21T14:43:45-05:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/2021/04/extremism/</loc>
+    <loc>https://fear.isthemindkiller.com/2021/04/extremism/</loc>
     <lastmod>2026-03-21T14:43:45-05:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/2021/03/litany-against-fear/</loc>
+    <loc>https://fear.isthemindkiller.com/2021/03/litany-against-fear/</loc>
     <lastmod>2026-03-21T14:43:45-05:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/pages/</loc>
+    <loc>https://fear.isthemindkiller.com/pages/</loc>
     <lastmod>2026-08-23T21:27:29-05:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/pages/references/</loc>
+    <loc>https://fear.isthemindkiller.com/pages/references/</loc>
     <lastmod>2026-08-23T21:27:29-05:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/</loc>
+    <loc>https://fear.isthemindkiller.com/tags/</loc>
   </url>
 </urlset>
